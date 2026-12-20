@@ -1,7 +1,7 @@
 # Правила проекта «Запасы»
 
 - Основа — PROJECT-START Lite 3
-- Атрибуция — [PROJECT-START Lite 3](https://github.com/V0l0ndem0rt/ai-project-start-lite) · адаптация [PROJECT-START 2.6.2 · V0l0ndem0rt](https://github.com/V0l0ndem0rt/ai-project-start/tree/v2.6.2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Атрибуция — [PROJECT-START Lite 3](https://github.com/V0l0ndem0rt/ai-project-start-lite) · адаптация [PROJECT-START · V0l0ndem0rt](https://github.com/V0l0ndem0rt/ai-project-start) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Назначение — компактное русскоязычное офлайн-приложение учёта домашних запасов для телефона.
 - Ключевые файлы — `index.html` (интерфейс и логика), `AGENTS.md` (постоянные правила), `HANDOFF.md` (текущее состояние и передача).
 - Запуск и проверка — открыть `index.html` локально в браузере при ширине окна 375 px без сети; проверить добавление целых количеств 1–999, отклонение `0`, `-1`, `1.5`, `1000`, удаление `.del` и сохранение массива в `localStorage` после перезагрузки.

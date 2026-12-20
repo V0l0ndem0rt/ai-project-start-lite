@@ -37,4 +37,4 @@
 
 ---
 
-[PROJECT-START Lite 3](https://github.com/V0l0ndem0rt/ai-project-start-lite) · адаптация [PROJECT-START 2.6.2 · V0l0ndem0rt](https://github.com/V0l0ndem0rt/ai-project-start/tree/v2.6.2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+[PROJECT-START Lite 3](https://github.com/V0l0ndem0rt/ai-project-start-lite) · адаптация [PROJECT-START · V0l0ndem0rt](https://github.com/V0l0ndem0rt/ai-project-start) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
